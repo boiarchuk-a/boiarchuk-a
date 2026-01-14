@@ -1,16 +1,50 @@
-## Hi there 👋
+# Привет! 👋
 
-<!--
-**boiarchuk-a/boiarchuk-a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я продуктовый аналитик с фокусом на прикладную аналитику и машинное обучение.  
+Работаю с пользовательскими и маркетинговыми данными, помогаю принимать продуктовые решения на основе метрик, гипотез и экспериментов.
 
-Here are some ideas to get you started:
+## О себе
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Мне важно понимать, как аналитика влияет на продукт и бизнес, а не просто считать показатели.  
+В проектах я анализирую поведение пользователей, сегментирую аудиторию и оцениваю эффективность продуктовых и маркетинговых решений.
+
+## Инструменты и технологии
+
+**Аналитика и продукт**
+- Продуктовая аналитика  
+- Математическая статистика  
+- A/B-тестирование  
+- Метрики: конверсия, retention, CPA, PR-AUC, Lift  
+
+**Технологии**
+- Python (pandas, NumPy, matplotlib, seaborn, scikit-learn)  
+- SQL  
+- MS Excel  
+- Git  
+
+**Данные и ML**
+- Redash  
+- MLflow, DVC  
+- FastAPI  
+- Работа с API  
+
+## Ключевые проекты
+
+| Проект | Описание | Стек |
+|------|---------|------|
+| Прогнозирование отклика клиентов | Модель оценки вероятности отклика на маркетинговые предложения | Python, pandas, scikit-learn |
+
+## Образование и развитие
+
+- Курсы по аналитике данных и машинному обучению  
+- Самостоятельное изучение Python, SQL и статистики  
+
+## Контакты
+
+- Telegram: @ww_alina_b_ww
+- Email: a.i.boyarchuk@mail.ru  
+- LinkedIn: www.linkedin.com/in/alina-boiarchuk-9a8348389
+
+## Интересы
+
+Детективная литература, сноуборд, путешествия.
